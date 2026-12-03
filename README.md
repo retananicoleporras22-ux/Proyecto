@@ -23,6 +23,7 @@ Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`)
   * `Reporte1.csv`: Salida de reporte operativo/analítico (`R1`).
   * `Reporte4.csv`: Salida de reporte de evolución mensual (`R4`).
   * `Resumen_pedido.pdf`: Documento resumen de pedido.
+  * `Grafico.pbix`: Conexión a power bi.
 * **`app/`**
   * `app_tecnonova_colab.ipynb`: Cuaderno interactivo en Python para Google Colab (`pyodbc`, `pandas`, `ipywidgets`) conectado a `TecnoNovaDB` mediante procedimientos almacenados.
 
