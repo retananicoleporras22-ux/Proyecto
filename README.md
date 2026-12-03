@@ -1,6 +1,6 @@
 # TecnoNovaDB — Sistema Transaccional, Analítico y Aplicación en Python
 
-Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`), junto con su documentación técnica en `docs/` y su cuaderno interactivo en Python para **Google Colab** en `app/`.
+Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`), junto con su documentación técnica y salidas de reportes en `docs/`, y su cuaderno interactivo en Python para **Google Colab** en `app/`.
 
 ## Estructura del Repositorio
 
@@ -15,6 +15,14 @@ Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`)
 * **`docs/`**
   * `diccionario_datos_y_3fn.md`: Diccionario de datos por entidad y justificación de la Tercera Forma Normal (3FN).
   * `justificacion_indices.md`: Diseño y justificación de índices agrupados y no agrupados con columnas `INCLUDE`.
+  * `A1.csv`: Salida de `dbo.usp_A1_DetalleVentasPlano`.
+  * `A2.csv`: Salida de `dbo.usp_A2_SerieMensualCategoria`.
+  * `A3.csv`: Salida de `dbo.usp_A3_PerfilClientesCorte`.
+  * `A4.csv`: Salida de `dbo.usp_A4_CanastaProductos`.
+  * `A5.csv`: Salida de `dbo.usp_A5_CalidadDatos`.
+  * `Reporte1.csv`: Salida de reporte operativo/analítico (`R1`).
+  * `Reporte4.csv`: Salida de reporte de evolución mensual (`R4`).
+  * `Resumen_pedido.pdf`: Documento resumen de pedido.
 * **`app/`**
   * `app_tecnonova_colab.ipynb`: Cuaderno interactivo en Python para Google Colab (`pyodbc`, `pandas`, `ipywidgets`) conectado a `TecnoNovaDB` mediante procedimientos almacenados.
 
