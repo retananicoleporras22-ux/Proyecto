@@ -1,6 +1,6 @@
 # TecnoNovaDB — Sistema Transaccional, Analítico y Aplicación en Python
 
-Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`), junto con su documentación técnica y salidas de reportes en `docs/`, y su cuaderno interactivo en Python para **Google Colab** en `app/`.
+Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`), junto con su documentación técnica, salidas de reportes e informe en **Power BI** en `docs/`, y su cuaderno interactivo en Python para **Google Colab** en `app/`.
 
 ## Estructura del Repositorio
 
@@ -23,7 +23,7 @@ Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`)
   * `Reporte1.csv`: Salida de reporte operativo/analítico (`R1`).
   * `Reporte4.csv`: Salida de reporte de evolución mensual (`R4`).
   * `Resumen_pedido.pdf`: Documento resumen de pedido.
-  * `Grafico.pbix`: Conexión a power bi.
+  * `Grafico.pbix`: Informe y conexión de visualización en **Power BI**.
 * **`app/`**
   * `app_tecnonova_colab.ipynb`: Cuaderno interactivo en Python para Google Colab (`pyodbc`, `pandas`, `ipywidgets`) conectado a `TecnoNovaDB` mediante procedimientos almacenados.
 
@@ -37,3 +37,9 @@ Proyecto de base de datos relacional en **Microsoft SQL Server** (`TecnoNovaDB`)
 1. Abre `app/app_tecnonova_colab.ipynb` en **Google Colab**.
 2. Configura los parámetros de conexión (`SQL_SERVER`, `SQL_DATABASE`, `SQL_USER`, `SQL_PASSWORD`) preferiblemente en los **Secretos** de Colab.
 3. Ejecuta las celdas para consultar el catálogo, gestionar productos (crear, actualizar y desactivar vía `usp_Producto_*`) y correr reportes o controles de calidad.
+
+## Informe en Power BI
+
+1. Abre `docs/Grafico.pbix` en **Power BI Desktop**.
+2. Revisa o actualiza el origen de datos conectado a `TecnoNovaDB` (o a las extracciones analíticas) según tu entorno local.
+3. Actualiza los visuales para inspeccionar las métricas, ventas, evolución o indicadores configurados en el informe.
